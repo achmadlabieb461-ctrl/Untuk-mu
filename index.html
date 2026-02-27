@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinta di Masa SMK</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Quicksand:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigasi -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="nav-title">Cinta di Masa SMK</h1>
+            <ul class="nav-menu">
+                <li><a href="#pembuka">Pembuka</a></li>
+                <li><a href="#cerita-awal">Cerita Awal</a></li>
+                <li><a href="#galeri">Galeri</a></li>
+                <li><a href="#penutup">Penutup</a></li>
+            </ul>
+            <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- Section Pembuka -->
+    <section id="pembuka" class="section pembuka-section">
+        <div class="section-container">
+            <h2 class="section-title">Pembuka</h2>
+            <div class="pembuka-content">
+                <i class="fas fa-heart heart-icon"></i>
+                <p class="pembuka-text">
+                    Haiiii... jadii aku mau ngenalin tentang seseorang yang spesiall setelah keluargaku niihhh,<br>
+                    mau tau ngga? mau tau aja apa mau tau bangett nihh // >w< //.<br>
+                    Jadii ini dia kisahku tentang orang ituu:
+                </p>
+                <div class="puisi">
+                    <p>Aku menulis ini bukan karena aku pandai merangkai kata ✍️</p>
+                    <p>tapi karena ada rasa yang terlalu sayang</p>
+                    <p>jika hanya kusimpan sendiri 🤍</p>
+                    <br>
+                    <p>Kamu datang di hidupku</p>
+                    <p>saat aku sudah hampir menyerah pada cinta 🌧️</p>
+                    <p>Dan entah bagaimana,</p>
+                    <p>semesta mempertemukanku kepadamu, lalu membuatku percaya lagi ✨</p>
+                    <p>tanpa memaksa, tanpa menjanjikan apa pun.</p>
+                    
+                  <p>Ini dia "Agistindwiangelina 🙂
+Masih di sini.
+Masih menjadi alasan
+kenapa hatiku tidak jadi menutup diri 🤍</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Cerita Awal -->
+    <section id="cerita-awal" class="section cerita-section">
+        <div class="section-container">
+            <h2 class="section-title">Pesan</h2>
+            <div class="cerita-content">
+                <div class="cerita-image">
+                    <img src="1.jpg" alt="Sekolah" class="img-placeholder">
+                </div>
+                <div class="cerita-text">
+                    <h3>Pesan untuk mu</h3>
+                    <p>
+                        Aku tidak sedang mencari siapa pun saat bertemu denganmu.
+Hatiku bahkan sudah bersiap untuk diam selamanya 🚪
+Tapi caramu hadir 
+tanpa disengaja 🌿
+membuat semua dinding itu runtuh perlahan.
+Kamu mengingatkanku
+bahwa cinta kadang tidak harus menyakitkan 🌷
+                    </p>
+                    <p>
+                        Aku menikmati setiap versi dirimu
+yang sempat aku kenal 💫
+Suaramu 😊
+Sifat tengilmu🤍
+bahkan jarak yang kadang muncul di antara kita 🌫️
+Bersamamu, aku belajar satu hal:
+mencintai tidak harus terburu-buru 🕊️
+                    </p>
+                    <p>
+                        Aku tidak selalu tahu harus bersikap bagaimana.
+Kadang aku memilih diam 🤐
+bukan karena tak peduli,
+tapi karena aku takut kehilangan
+caramu melihatku sekarang 💔
+Jika pernah terasa ragu,
+percayalah—
+rasaku tidak pernah main-main 🤍
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Galeri Kenangan (dengan fitur upload & hapus) -->
+    <section id="galeri" class="section galeri-section">
+        <div class="section-container">
+            <h2 class="section-title">Galeri Kenangan</h2>
+            <p class="section-subtitle">Upload foto kenanganmu dan tulis ceritanya</p>
+            <!-- Form Upload (Desain Baru-->
+<div class="upload-form">
+    <h3>Tambah Kenangan Baru</h3>
+    <div class="upload-area" id="uploadArea">
+        <div class="upload-preview" id="uploadPreview">
+            <i class="fas fa-cloud-upload-alt"></i>
+            <p>Drag & drop foto di sini atau klik untuk memilih</p>
+            <span class="file-info">Format: JPG, PNG, GIF (Maks 5MB)</span>
+        </div>
+        <input type="file" id="foto-upload" accept="image/*" hidden>
+        <button type="button" class="btn-pilih" id="pilihFotoBtn">
+            <i class="fas fa-folder-open"></i> Pilih Foto
+        </button>
+    </div>
+    <div class="form-group">
+        <label for="caption"><i class="fas fa-pen"></i> Tulis Cerita</label>
+        <textarea id="caption" rows="3" placeholder="Ceritakan momen di balik foto ini..."></textarea>
+    </div>
+    <button id="tambah-foto-btn" class="btn-tambah">
+        <i class="fas fa-heart"></i> Simpan Kenangan
+    </button>
+</div>
+
+            <!-- Grid Galeri -->
+            <div class="galeri-grid" id="galeri-grid"></div>
+        </div>
+    </section>
+
+    <!-- Section Penutup -->
+    <section id="penutup" class="section penutup-section">
+        <div class="section-container">
+            <h2 class="section-title">Penutup</h2>
+            <div class="penutup-content">
+                <i class="fas fa-heart heart-beat"></i>
+                <h3>Terima Kasih Telah Menjadi Bagian dari Ceritaku</h3>
+                <p>
+                    Aku tidak menulis ini untuk menuntut jawaban 🙏
+Aku hanya ingin kamu tahu,
+kehadiranmu berarti 💐
+Kamu datang di waktu yang paling rapuh, disaat aku tidak ingin mencintai orang lagi, disaat dunia memberikanku banyak tekanan, kau selalu dapat membuatku menjadi lebih baik
+meski aku banyak membuatmu kecewa, meski aku mengalami banyak hal setelah aku mengenalmu, tapi aku bersyukur atas semua yang telah ku alami.
+Justru setelah wku sedikit lebih banyak mengerti tentangmu disitulah
+kamu menjadi yang paling istimewa ✨
+                </p>
+                <p>
+                    Jika suatu hari kamu bertanya
+kenapa aku begitu menghargaimu 🤍
+jawabannya sederhana:
+aku memiliki rasa yang tidak main main kepadamu🌷
+                </p>
+                <p class="signature">Dengan cinta, <br> Untukmu yang selalu spesial</p>
+                <div class="closing-note">
+                    <p>Website ini dibuat dengan penuh kasih sebagai kenangan akan masa-masa indah kita.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>di tulis dengan sepenuh hati<i class="fas fa-heart"></i> untuk kenangan abadi</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
